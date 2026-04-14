@@ -1,0 +1,8 @@
+3. Abra o terminal (cmd ou PowerShell) nessa pasta e rode:
+bashpip install -r requirements.txt
+python authorize_gmail.py
+4. O navegador vai abrir pedindo para você fazer login no Gmail com andre.r.bertollo@gmail.com e autorizar o app. Clique em "Permitir".
+5. O terminal vai imprimir um JSON grande — esse é o conteúdo do token.json. Copie tudo e me manda aqui, que eu configuro o resto do GitHub Actions pra você.
+Uma coisa importante: como seu projeto no Google Cloud provavelmente ainda está em modo de teste, você precisa adicionar seu e-mail como usuário de teste antes de rodar. Acesse:
+👉 console.cloud.google.com/apis/credentials/consent → seção Test users → + Add Users → adiciona andre.r.bertollo@gmail.com
+Depois é só rodar o authorize_gmail.py e me mandar o token!
